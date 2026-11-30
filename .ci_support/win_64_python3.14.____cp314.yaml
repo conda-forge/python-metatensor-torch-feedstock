@@ -9,7 +9,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '2022'
 libtorch:
-- '2.14'
+- '2.15'
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -17,6 +17,6 @@ pin_run_as_build:
 python:
 - 3.14.* *_cp314
 pytorch:
-- '2.14'
+- '2.15'
 target_platform:
 - win-64
