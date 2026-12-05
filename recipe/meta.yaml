@@ -10,7 +10,7 @@ source:
   sha256: e7458b9c63c5e40145b3778a6f003564a45d83a5cb0021a6a9963c6e0a82bb04
 
 build:
-  number: 1
+  number: 2
 
 outputs:
   - name: python-{{ name|lower }}
